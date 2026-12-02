@@ -6,7 +6,7 @@
 /*signal*/
 #define DRAG_TOOL_SIGNAL 1
 
-class DragTool {
+class CDragTool {
   unsigned int m_pressX;
   unsigned int m_pressY;
   const char* m_dragName;
