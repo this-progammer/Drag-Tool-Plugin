@@ -28,6 +28,9 @@ public:
     *m_dragName = drag;
     return m_dragName;
   }
+
+  void BeginDrag(unsigned int x, unsigned int y);
+  void EndDrag();
 };
 
 #endif
